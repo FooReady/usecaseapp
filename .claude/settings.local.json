@@ -6,7 +6,15 @@
       "Bash(npm install:*)",
       "Bash(npx shadcn@latest init -d)",
       "Bash(npx shadcn@latest add input card -y)",
-      "Bash(npm run:*)"
+      "Bash(npm run:*)",
+      "Bash(gh auth:*)",
+      "Bash(where gh:*)",
+      "Read(//c/Program Files/**)",
+      "Read(//c/Program Files \\(x86\\)/**)",
+      "Bash(winget install:*)",
+      "Bash(export PATH=\"$PATH:/c/Program Files/GitHub CLI\")",
+      "Bash(gh repo:*)",
+      "Bash(gh pr:*)"
     ]
   }
 }
