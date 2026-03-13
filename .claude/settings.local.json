@@ -4,7 +4,9 @@
       "Bash(mv /tmp/_claude_backup .claude)",
       "Bash(mv /tmp/_doc_backup Documentation)",
       "Bash(npm install:*)",
-      "Bash(npx shadcn@latest init -d)"
+      "Bash(npx shadcn@latest init -d)",
+      "Bash(npx shadcn@latest add input card -y)",
+      "Bash(npm run:*)"
     ]
   }
 }
