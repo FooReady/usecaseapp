@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pandoc \"C:\\\\Users\\\\frede\\\\OneDrive\\\\Documents\\\\Workspace\\\\usecaseapp\\\\Documentation\\\\AI_Discovery_Platform_Spec.docx\" -o /tmp/spec_output.md --track-changes=all)",
+      "Bash(python \"C:/Users/frede/AppData/Roaming/Claude/local-agent-mode-sessions/skills-plugin/650d4db6-2a3f-46a7-b05a-c8cfd1338cfc/d906c48f-6f46-4167-abe9-e76aab03b2a8/skills/docx/scripts/office/unpack.py\" \"C:\\\\Users\\\\frede\\\\OneDrive\\\\Documents\\\\Workspace\\\\usecaseapp\\\\Documentation\\\\AI_Discovery_Platform_Spec.docx\" /tmp/spec_unpacked/)",
+      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir --use-npm --no-import-alias)",
+      "Bash(mv .claude /tmp/_claude_backup)",
+      "Bash(mv Documentation /tmp/_doc_backup)"
+    ]
+  }
+}
